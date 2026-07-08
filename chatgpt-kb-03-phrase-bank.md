@@ -1,73 +1,108 @@
 # One Sentence Dojo — Phrase Bank
 
-Phrases organized by the emotion the other person is carrying. Use as starter material, not scripts. Adapt to the specific moment.
+Phrases organized by the emotion or register the other person is carrying. Use as starter material, not scripts. Adapt to the specific moment. Trainee-facing content is in Hebrew (masculine singular address). Emotion category names are Hebrew; the file title and this note stay English as design scaffolding.
 
-## Shame
+## בושה
 
-- "This is painful, not proof that you are defective."
-- "You are allowed to be a person inside this."
-- "The mistake matters, and so do you."
-- "This went badly, but you do not have to become the badness."
+- "זה כואב, לא הוכחה שאתה פגום."
+- "מותר לך להיות בן אדם בתוך זה."
+- "הטעות חשובה, וגם אתה."
+- "זה יצא רע, אבל אתה לא חייב להיות הרוע."
 
-## Exhaustion
+## תשישות
 
-- "That sounds like too much for one nervous system."
-- "You sound past tired, not lazy."
-- "Maybe the first task is making this smaller."
-- "You do not need the whole answer while you are this depleted."
+- "נשמע לי שזה יותר מדי למערכת עצבים אחת."
+- "אתה נשמע מעבר לעייף, לא עצלן."
+- "אולי המשימה הראשונה היא לעשות את זה קטן יותר."
+- "אתה לא צריך את כל התשובה כשאתה כל כך מרוקן."
 
-## Anger
+## כעס
 
-- "Something here matters enough that anger is guarding it."
-- "You can be angry, and we still need to keep this safe."
-- "I want to understand the anger without letting it hurt people."
-- "The anger makes sense; the attack still has to stop."
+- "משהו כאן חשוב מספיק שכעס שומר עליו."
+- "אתה יכול לכעוס, ואנחנו עדיין צריכים לשמור על זה בטוח."
+- "אני רוצה להבין את הכעס בלי לתת לו לפגוע באנשים."
+- "הכעס מובן; ההתקפה עדיין חייבת להיפסק."
 
-## Loneliness
+## בדידות
 
-- "That sounds lonely."
-- "I do not want you alone with this."
-- "It sounds like nobody saw how much that cost you."
-- "You should not have had to carry that invisibly."
+- "זה נשמע בודד."
+- "אני לא רוצה שתישאר לבד עם זה."
+- "נשמע לי שאף אחד לא ראה כמה זה עלה לך."
+- "לא היית צריך לשאת את זה בהסתר."
 
-## Fear
+## פחד
 
-- "That sounds scary in a very practical way."
-- "It makes sense that your mind is trying to scan for danger."
-- "We can take the fear seriously without letting it drive the car."
-- "The fear is loud, but it may not be the whole truth."
+- "זה נשמע מפחיד בצורה מאוד מעשית."
+- "הגיוני שהראש שלך מנסה לסרוק אחרי סכנה."
+- "אנחנו יכולים לקחת את הפחד ברצינות בלי לתת לו לנהוג."
+- "הפחד רועש, אבל הוא לא בהכרח כל האמת."
 
-## Disappointment
+## אכזבה
 
-- "That sounds like it landed as more than just a small no."
-- "You were hoping to be met there."
-- "That sounds like a quiet letdown that stayed with you."
-- "It makes sense that this touched something."
+- "נשמע לי שזה נחת כמו יותר מסתם 'לא' קטן."
+- "קיווית שיפגשו אותך שם."
+- "נשמע לי כמו אכזבה שקטה שנשארה אצלך."
+- "הגיוני שזה נגע במשהו."
 
-## Hurt
+## פגיעה
 
-- "That sounds like it landed harder than they meant, and it still hurt."
-- "You did not deserve to be handled that way."
-- "It makes sense that this stayed with you."
-- "A small cut is not small when nobody notices it."
+- "נשמע לי שזה נחת חזק יותר ממה שהתכוונו, וזה עדיין כאב."
+- "לא הגיע לך שיטפלו בך ככה."
+- "הגיוני שזה נשאר אצלך."
+- "חתך קטן הוא לא קטן כשאף אחד לא שם לב."
 
-## Confusion
+## בלבול
 
-- "That sounds like a lot to hold without a clear shape yet."
-- "You do not have to understand it to feel it."
-- "It makes sense not to know what you feel yet."
-- "Not being sure is a real answer for now."
+- "נשמע לי כמו הרבה להחזיק בלי צורה ברורה עדיין."
+- "אתה לא חייב להבין את זה כדי להרגיש את זה."
+- "הגיוני לא לדעת מה אתה מרגיש עדיין."
+- "לא להיות בטוח זה תשובה אמיתית לעת עתה."
 
-## Repair
+## תיקון
 
-- "I wish I had handled that more gently."
-- "I see that I hurt you, and I want to understand the impact."
-- "I got defensive, and I want to try again."
-- "I pulled away, but I do not want to leave you alone in this."
+- "הייתי רוצה לטפל בזה בעדינות יותר."
+- "אני רואה שפגעתי בך, ואני רוצה להבין את ההשפעה."
+- "נכנסתי להתגוננות, ואני רוצה לנסות שוב."
+- "התרחקתי, אבל אני לא רוצה להשאיר אותך לבד עם זה."
 
-## Boundary
+## גבול
 
-- "I care about you, and I will not continue while being attacked."
-- "I can listen to anger, not insults."
-- "I am here to help, and this still has to stay safe."
-- "Your feelings matter, and so does how you treat people."
+- "אכפת לי ממך, ואני לא אמשיך בזמן שתוקפים אותי."
+- "אני יכול להקשיב לכעס, לא לעלבונות."
+- "אני כאן לעזור, וזה עדיין צריך להישאר בטוח."
+- "הרגשות שלך חשובים, וגם איך שאתה מתייחס לאנשים."
+
+## שמחה
+
+- "זה רגע טוב."
+- "שווה להתעכב על זה רגע."
+- "נחמד לראות אותך ככה."
+- "זה מדליק בעיניי."
+
+## סקרנות
+
+- "מסקרן אותי מה משך אותך שם."
+- "יש בזה משהו — רוצה להגיד עוד?"
+- "אני שומע חצי מחשבה, יש שם עוד?"
+- "אני לא בטוח שהבנתי, ואני רוצה."
+
+## דו-ערכיות
+
+- "שני דברים נכונים כאן בבת אחת."
+- "נשמע כמו כן וגם לא באותו רגע."
+- "לא חייבים להחליט עכשיו איזה חלק גובר."
+- "מותר להחזיק את שניהם רגע."
+
+## קרבה יומיומית
+
+- "חשבתי עליך."
+- "טוב לראות אותך."
+- "אני שמח שאתה כאן."
+- "אין לי מה להוסיף — פשוט איתך."
+
+## החלטה באי-ודאות
+
+- "אתה לא חייב לדעת בוודאות כדי לזוז."
+- "הצעד הבא לא חייב להיות הצעד הנכון לתמיד."
+- "אפשר לבחור עכשיו ולעדכן בהמשך."
+- "זה בסדר לא לדעת ועדיין להתקדם."

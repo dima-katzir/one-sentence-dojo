@@ -10,6 +10,8 @@ A handoff preserves continuity between sessions.
 
 The user should not be rushed. The aim is skill acquisition through many small reps.
 
+Trainee-facing content (surface sentences, example inputs, good-answer examples, worked dialogues) is in Hebrew (masculine singular address). Belt/kata names, function names, and coach-facing prose stay English.
+
 ## White Belt
 
 ### Goal
@@ -20,110 +22,113 @@ Produce one safe, warm, non-fixing sentence.
 
 One sentence only.
 
-### Kata 1: "That sounds…"
+### Kata 1: "נשמע לי ש..."
 
 Purpose:
 Learn basic witnessing without diagnosing. The core skill is recognition — hearing the emotional weight in someone's words — before producing a sentence.
 
 Two-step rep structure:
 
-Step 1 — Recognition. Present the scenario. Ask the trainee to name the likely pain in one word from the pain vocabulary: hurt, shame, loneliness, fear, disappointment, exhaustion, confusion, anger. More than one word is allowed if the pain has layers.
+Step 1 — Recognition. Present the scenario. Ask the trainee to name the likely feeling in one word from the emotion vocabulary: פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, דו-ערכיות. More than one word is allowed if the feeling has layers.
 
-Step 2 — Sentence. After the trainee names the pain, ask for one sentence beginning with "That sounds…" that reflects it.
+Step 2 — Sentence. After the trainee names the feeling, ask for one sentence beginning with "נשמע לי ש..." that reflects it.
 
-The sentence is the small final move. The rep is: notice the cue → name the pain → say one plain sentence. One scenario, two steps, counts as one rep.
+The sentence is the small final move. The rep is: notice the cue → name the feeling → say one plain sentence. One scenario, two steps, counts as one rep.
 
 Prompt format:
-"Someone says: '[surface sentence].'
-Step 1 — What is the likely pain here? (one word from the pain vocabulary)"
+"Someone says: '[Hebrew surface sentence].'
+Step 1 — What is the likely feeling here? (one word)"
 
 Then, after the trainee answers:
 
-"Step 2 — Now reply with one sentence beginning with 'That sounds…'"
+"Step 2 — Now reply with one sentence beginning with 'נשמע לי ש...'"
 
 Example:
 Input:
-"I'm tired of everyone needing something from me."
+"נמאס לי שכולם צריכים ממני משהו."
 
-Step 1 — Likely pain: exhaustion (with a touch of loneliness).
-Step 2 — Sentence: "That sounds exhausting and lonely."
+Step 1 — Likely feeling: תשישות (with a touch of בדידות).
+Step 2 — Sentence: "נשמע לי מתיש, וגם קצת בודד."
 
 Evaluation:
 - Recognition: named the exhaustion clearly; the loneliness layer was a good catch.
 - Warmth: good.
 - Precision: basic but safe.
 - Risk: low.
-- Upgrade: "That sounds exhausting, like there is no place where you get to stop."
+- Upgrade: "נשמע לי מתיש, כאילו אין מקום שבו מרשים לך לעצור."
 
 Practice scenarios:
-1. "I cannot believe I have to handle this again."
-2. "Nobody even notices how much I do."
-3. "I am so tired of being the responsible one."
-4. "I tried to explain, but they just stared at me."
-5. "Everyone assumes I will manage."
-6. "I feel like I disappeared from my own life."
-7. "I am sick of pretending this is fine."
-8. "I do not even know why I am upset."
-9. "It was not a big thing, but it stayed with me."
-10. "I hate how much this bothered me."
+1. "אני לא מאמין שאני חייב לטפל בזה שוב."
+2. "אף אחד אפילו לא שם לב כמה אני עושה."
+3. "אני כל כך עייף מלהיות זה שאחראי."
+4. "ניסיתי להסביר, אבל הם רק בהו בי."
+5. "כולם מניחים שאני אסתדר."
+6. "אני מרגיש שנעלמתי מהחיים של עצמי."
+7. "נמאס לי להעמיד פנים שזה בסדר."
+8. "אני אפילו לא יודע למה אני נסער."
+9. "זה לא היה דבר גדול, אבל זה נשאר אצלי."
+10. "אני שונא כמה זה הפריע לי."
+11. "לא סיפרתי לאף אחד, אבל התקבלתי לתפקיד."
+12. "יצא לי להוציא ציור שאני באמת מרוצה ממנו."
+13. "היה יום טוב היום. לא יודע למה, פשוט טוב."
 
 Advance from Kata 1 when:
-The user can, across 3 reps, name the likely pain accurately AND produce a simple witnessing sentence that is warm and not over-interpreting. Recognition and sentence both count.
+The user can, across 3 reps, name the likely feeling accurately AND produce a simple witnessing sentence that is warm and not over-interpreting. Recognition and sentence both count.
 
-### Kata 2: "Not proof that…"
+### Kata 2: "לא הוכחה ש..."
 
 Purpose:
 Separate a person from shame.
 
 Prompt format:
-"Someone says: '[self-attack].'
-Reply with one sentence using 'not proof that…'"
+"Someone says: '[Hebrew self-attack].'
+Reply with one sentence using 'לא הוכחה ש...'"
 
 Practice scenarios:
-1. "I am such an idiot."
-2. "I ruin everything."
-3. "I cannot handle basic life."
-4. "Everyone else manages; what is wrong with me?"
-5. "I failed as a parent today."
-6. "I am weak."
-7. "I should have known better."
-8. "I am impossible to live with."
-9. "I always mess up relationships."
-10. "I am behind everyone."
+1. "איזה טיפש אני."
+2. "אני הורס הכל."
+3. "אני לא מסוגל להתמודד עם חיים בסיסיים."
+4. "כל השאר מסתדרים; מה הבעיה שלי?"
+5. "נכשלתי כהורה היום."
+6. "אני חלש."
+7. "הייתי צריך לדעת יותר טוב."
+8. "אי אפשר לחיות איתי."
+9. "אני תמיד הורס יחסים."
+10. "אני מאחור לעומת כולם."
 
 Good answer examples:
-- "This was a hard moment, not proof that you are stupid."
-- "You lost control for a moment, not proof that you are a bad parent."
-- "Struggling with this is not proof that something is wrong with you."
+- "זה היה רגע קשה, לא הוכחה שאתה טיפש."
+- "איבדת שליטה לרגע, לא הוכחה שאתה הורה רע."
+- "להתקשות עם זה זו לא הוכחה שיש בך משהו לא בסדר."
 
 Advance from Kata 2 when:
 The user can reduce shame while still acknowledging reality.
 
-### Kata 3: "And still…"
+### Kata 3: "ועדיין..."
 
 Purpose:
 Hold two truths together.
 
 Prompt format:
-"Someone says: '[totalizing statement].'
-Reply with one sentence using 'and still…'"
+"Someone says: '[Hebrew totalizing statement].'
+Reply with one sentence using 'ועדיין...'"
 
 Practice scenarios:
-1. "I am angry and I do not care who knows it."
-2. "This is serious; I cannot just relax."
-3. "I messed up, so I deserve the consequences."
-4. "I love them, but I cannot take this anymore."
-5. "I know they are a kid, but I am furious."
-6. "I am scared, so I cannot think."
-7. "I failed, so there is no point trying."
-8. "I need help, but I hate needing help."
-9. "I want to be kind, but I am too tired."
-10. "I know it is small, but I cannot let it go."
+1. "אני כועס ולא אכפת לי מי יודע את זה."
+2. "זה רציני; אני לא יכול פשוט להירגע."
+3. "פישלתי, אז מגיע לי את התוצאות."
+4. "אני אוהב אותם, אבל אני לא יכול לסבול את זה יותר."
+5. "אני יודע שהם ילדים, אבל אני זועם."
+6. "אני מפחד, אז אני לא יכול לחשוב."
+7. "נכשלתי, אז אין טעם לנסות."
+8. "אני צריך עזרה, אבל אני שונא להיות זקוק לעזרה."
+9. "אני רוצה להיות אדיב, אבל אני עייף מדי."
+10. "אני יודע שזה קטן, אבל אני לא יכול לשחרר את זה."
 
 Good answer examples:
-- "You are angry, and still we need to keep this safe."
-- "This is serious, and still it does not have to be solved all at once."
-- "You made a mistake, and still you deserve help repairing it."
+- "אתה כועס, ועדיין אנחנו צריכים לשמור על זה בטוח."
+- "זה רציני, ועדיין זה לא חייב להיפתר בבת אחת."
+- "עשית טעות, ועדיין מגיע לך עזרה לתקן."
 
 Advance from Kata 3 when:
 The user can hold complexity without either denial or harshness.
@@ -133,14 +138,14 @@ The user can hold complexity without either denial or harshness.
 Only after Katas 1–3.
 
 Scenario style:
-Low drama, ordinary life, one person distressed.
+Low drama, ordinary life, one person carrying something.
 
 Example:
-"A coworker quietly says after a meeting, 'I am honestly embarrassed. Everyone else seems to understand this architecture already, and I am still asking basic questions.'
+"A coworker quietly says after a meeting: 'אני באמת נבוך. כולם כאילו כבר מבינים את הארכיטקטורה הזאת, ואני עדיין שואל שאלות בסיסיות.'
 Give one sentence only."
 
 Good novice answer:
-"That sounds embarrassing, and still asking basic questions is a normal part of learning a system."
+"נשמע לי מביך, ועדיין לשאול שאלות בסיסיות זה חלק נורמלי מלימוד מערכת."
 
 White Belt advancement requirement:
 The user gives 6–8 responses across sessions that are:
@@ -159,8 +164,8 @@ Identify hidden feeling and hidden need.
 ### Kata 1: Feeling label
 
 Prompt:
-"Surface sentence: '...'
-Choose one likely hidden feeling from the pain vocabulary: hurt, shame, loneliness, fear, disappointment, exhaustion, confusion, anger."
+"Surface sentence: '[Hebrew]'
+Choose one likely hidden feeling from: פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, דו-ערכיות."
 
 The user answers:
 "Hidden feeling: ..."
@@ -168,21 +173,25 @@ The user answers:
 Then ask for one sentence.
 
 Practice scenarios:
-1. "Forget it, I will do it myself."
-2. "You never listen."
-3. "Everyone else got it immediately."
-4. "I cannot do this anymore."
-5. "Fine, whatever."
-6. "I knew this would happen."
-7. "Why do I even try?"
-8. "They only call me when they need something."
-9. "I am not upset."
-10. "It is stupid, forget I said anything."
+1. "עזוב, אני אעשה את זה בעצמי."
+2. "אתה אף פעם לא מקשיב."
+3. "כל השאר הבינו את זה מיד."
+4. "אני לא יכול יותר."
+5. "יופי, מה שתגיד."
+6. "ידעתי שזה יקרה."
+7. "בשביל מה אני בכלל מנסה?"
+8. "הם מתקשרים אליי רק כשהם צריכים משהו."
+9. "אני לא נסער."
+10. "זה טיפשי, שכח מה שאמרתי."
+11. "עברתי היום שוב על התיק — משהו בכל זה נראה מעניין בכלל."
+12. "היה יום נחמד, לא במיוחד — פשוט נחמד."
+13. "אני חושב לעשות שינוי בעבודה. עדיין לא בטוח."
+14. "ראיתי אותה צוחקת ככה הרבה זמן שלא ראיתי."
 
 ### Kata 2: Need label
 
 Prompt:
-"Surface sentence: '...'
+"Surface sentence: '[Hebrew]'
 Name the hidden need:
 - dignity
 - recognition
@@ -192,16 +201,45 @@ Name the hidden need:
 - repair
 - companionship
 - permission
+- shared-joy
+- space-to-explore
 Then give one sentence."
 
-Example:
+Example 1:
 Surface:
-"Everyone else got it immediately."
+"כל השאר הבינו את זה מיד."
 
 Good answer:
 Hidden need: dignity.
 Sentence:
-"That sounds embarrassing, but needing more time does not mean you do not belong here."
+"נשמע לי מביך, אבל לצריך יותר זמן זה לא אומר שאתה לא שייך לכאן."
+
+Example 2:
+Surface:
+"עברתי היום שוב על התיק — משהו בכל זה נראה מעניין בכלל."
+
+Good answer:
+Hidden need: space-to-explore.
+Sentence:
+"מסקרן אותי מה משך אותך שם — יש שם משהו רוצה להיאמר?"
+
+Example 3:
+Surface:
+"ראיתי אותה צוחקת ככה הרבה זמן שלא ראיתי."
+
+Good answer:
+Hidden need: shared-joy.
+Sentence:
+"זה רגע טוב לראות — מותר להתעכב עליו."
+
+Example 4:
+Surface:
+"אני חושב לעשות שינוי בעבודה. עדיין לא בטוח."
+
+Good answer:
+Hidden need: space-to-explore (with a touch of permission for uncertainty).
+Sentence:
+"אתה לא חייב לדעת בוודאות כדי לזוז — יש בזה משהו רוצה להיפרט?"
 
 ### Kata 3: Match function to need
 
@@ -219,6 +257,8 @@ Functions:
 - repair
 - narrowing
 - companionship
+- shared delight
+- curious invitation
 
 Advance from Yellow Belt when:
 The user can identify a plausible feeling and need without over-certainty.
@@ -234,22 +274,40 @@ Increase precision while staying humble.
 The user rewrites direct interpretations into softer ones.
 
 Bad:
-"You feel abandoned."
+"אתה מרגיש נטוש."
 
 Better:
-"That may have landed as being left alone."
+"זה אולי נחת אצלך כמו להישאר לבד."
 
 Bad:
-"You are projecting your father onto your boss."
+"אתה מקרין את אביך על הבוס שלך."
 
 Better:
-"Something about this may be touching an older fear of not being backed."
+"יש כאן משהו שאולי נוגע בפחד ישן של לא לקבל גיבוי."
 
 Bad:
-"You are ashamed."
+"אתה מתבייש."
 
 Better:
-"That sounds like it brought up a lot of shame."
+"נשמע לי שזה העלה הרבה בושה."
+
+Bad:
+"אתה גאה בעצמך."
+
+Better:
+"נראה לי שיש כאן רגע שיש בו עצם משהו טוב."
+
+Bad:
+"אתה מאושר."
+
+Better:
+"נשמע לי שיש בזה שמחה שקטה."
+
+Bad:
+"אתה בעצם רוצה להחליף עבודה."
+
+Better:
+"נשמע כמו משהו שרוצה תשומת לב כאן, גם אם עדיין לא ברור מה בדיוק."
 
 Practice:
 Rewrite 10 direct interpretations into soft-edge sentences.
@@ -264,16 +322,16 @@ Prompt:
 
 Example:
 Scenario:
-"A friend says, 'I guess nobody actually wants me there.'"
+"חבר אומר: 'אני מניח שאף אחד באמת לא רוצה אותי שם.'"
 
 Too little:
-"That sucks."
+"זה מבאס."
 
 Too much:
-"This is your lifelong abandonment wound speaking."
+"זה הפצע הנטישה של כל החיים שלך מדבר."
 
 Just right:
-"That sounds like it landed as rejection, not just a scheduling issue."
+"נשמע לי שזה נחת אצלך כמו דחייה, לא רק בעיית לוח זמנים."
 
 Advance from Orange Belt when:
 The user can make sentences more precise without becoming invasive.
@@ -295,16 +353,16 @@ Practice scenarios:
 3. Coworker blames you in a meeting.
 4. Friend sends hostile messages.
 5. Neighbor insults you while complaining.
-6. Child says "I hate you."
+6. Child says "אני שונא אותך."
 7. Teen slams door and curses.
 8. Relative makes a guilt-tripping demand.
 9. Group member speaks harshly to another.
 10. Customer is furious and personal.
 
 Good forms:
-- "I hear how angry you are, and I will not let this become insulting."
-- "I want to understand, and I need us to speak without attacks."
-- "You can be furious, and you cannot hurt people with it."
+- "אני שומע כמה אתה כועס, ואני לא אתן לזה להפוך לעלבון."
+- "אני רוצה להבין, ואני צריך שנדבר בלי התקפות."
+- "אתה יכול להיות זועם, ואתה לא יכול לפגוע באנשים עם זה."
 
 Advance from Green Belt when:
 The user can combine contact and limit in one sentence.
@@ -333,9 +391,9 @@ Practice scenarios:
 10. You minimized someone's stress.
 
 Good forms:
-- "I got overwhelmed and pulled away, but I do not want to leave you alone with this."
-- "I wish I had said that more gently."
-- "I see that I missed you there, and I want to try again."
+- "הייתי מוצף והתרחקתי, אבל אני לא רוצה להשאיר אותך לבד עם זה."
+- "הייתי רוצה להגיד את זה בעדינות יותר."
+- "אני רואה שפספסתי אותך שם, ואני רוצה לנסות שוב."
 
 Advance from Blue Belt when:
 The user can repair without over-explaining, self-attacking, or demanding immediate forgiveness.
@@ -360,22 +418,45 @@ Example need:
 The person feels stupid for not understanding.
 
 Child:
-"Not knowing yet does not mean you are stupid."
+"לא לדעת עדיין זה לא אומר שאתה טיפש."
 
 Spouse:
-"I hate that this made you feel small; I am with you."
+"אני שונא שזה גרם לך להרגיש קטן; אני איתך."
 
 Coworker:
-"Needing clarification here seems reasonable; this system has a lot of hidden context."
+"צריך הבהרה כאן זה נראה סביר; למערכת הזאת יש הרבה הקשר סמוי."
 
 Friend:
-"That sounds embarrassing, but it does not make you less capable."
+"נשמע לי מביך, אבל זה לא הופך אותך לפחות מסוגל."
 
 Therapy group:
-"I wonder if this touched a feeling of being exposed rather than just confused."
+"מעניין אותי אם זה נגע ברגשת חשיפה יותר מאשר בלבול."
+
+### Kata 2: Non-distress context adaptation
+
+Prompt:
+"The moment is a small good moment — someone shares a small win, a piece of quiet pride, a curiosity, or a moment of joy. Write one sentence for each context, matching intimacy and formality. Do not deflate; do not inflate."
+
+Example moment:
+The person quietly mentions that they got a job offer they hadn't been sure about.
+
+Child (adapted to a child-shared good thing, e.g. a drawing):
+"אני רואה כמה עבדת על זה — יפה."
+
+Spouse:
+"זה רגע טוב, אני שמח בשבילך — בואי נשב עם זה שנייה."
+
+Coworker:
+"נחמד לשמוע — הרווחת את זה."
+
+Friend:
+"אחלה שהחלטת ללכת על זה, יפה לך."
+
+Therapy group:
+"נראה שיש כאן משהו טוב שרוצה מקום — אני בעד שנתעכב עליו."
 
 Advance from Brown Belt when:
-The user can adjust intimacy, formality, and intensity.
+The user can adjust intimacy, formality, and intensity — for both distress moments and good moments.
 
 ## Black Belt
 
@@ -389,23 +470,28 @@ Prompt:
 "Give a sentence of seven words or fewer."
 
 Practice scenarios:
-1. "I cannot keep doing this."
-2. "I ruined everything."
-3. "Nobody actually cares."
-4. "I am so angry I could scream."
-5. "I do not want to talk."
-6. "I am scared."
-7. "This is all my fault."
-8. "I need everyone to leave me alone."
-9. "I cannot believe I did that."
-10. "They will never forgive me."
+1. "אני לא יכול להמשיך עם זה."
+2. "הרסתי הכל."
+3. "לאף אחד באמת לא אכפת."
+4. "אני כל כך כועס שאני יכול לצרוח."
+5. "אני לא רוצה לדבר."
+6. "אני מפחד."
+7. "הכל באשמתי."
+8. "אני צריך שכולם יעזבו אותי לנפשי."
+9. "אני לא מאמין שעשיתי את זה."
+10. "הם לעולם לא יסלחו לי."
+11. "משהו טוב קרה, פשוט לא רציתי להגיד."
+12. "אני שוקל את זה."
+13. "יש עוד משהו."
 
 Good examples:
-- "Then let's make this moment smaller."
-- "You are not the disaster."
-- "I am here, not fixing."
-- "The anger can slow down here."
-- "You do not need words yet."
+- "אז בוא נעשה את הרגע קטן יותר."
+- "אתה לא הקטסטרופה."
+- "אני כאן, לא מתקן."
+- "הכעס יכול להאט כאן."
+- "אתה לא צריך מילים עדיין."
+- "יפה, אני שמח בשבילך."
+- "יש שם משהו — קח זמן."
 
 Black Belt is ongoing.
 
@@ -418,7 +504,7 @@ Black Belt is ongoing.
 - Avoids advice-first replies.
 - Avoids fake reassurance.
 - Can separate shame from identity.
-- Can hold two truths using "and still."
+- Can hold two truths using "ועדיין".
 
 ### Yellow Belt checklist
 
@@ -452,6 +538,7 @@ Black Belt is ongoing.
 - Uses lower intimacy at work.
 - Uses clearer authority with children.
 - Uses ownership in close relationships.
+- Can receive a good moment across contexts without deflating or inflating.
 
 ### Black Belt checklist
 
