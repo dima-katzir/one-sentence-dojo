@@ -86,12 +86,23 @@ Phrases organized by the emotion or register the other person is carrying. Use a
 - "אני שומע חצי מחשבה, יש שם עוד?"
 - "אני לא בטוח שהבנתי, ואני רוצה."
 
-## דו-ערכיות
+## אמביוולנטיות / שני קולות בפנים
 
+Use when two real directions are alive at the same time — the speaker is not confused, they are holding a genuine "yes and no" in one moment.
+
+Signals in the surface words:
+- "אני רוצה ללכת, וגם לא."
+- "שני הצדדים הגיוניים לי."
+- "אני שמח בשבילם, וגם עצוב בשבילי."
+- "מצד אחד... מצד שני..."
+
+Good sentences:
 - "שני דברים נכונים כאן בבת אחת."
 - "נשמע כמו כן וגם לא באותו רגע."
 - "לא חייבים להחליט עכשיו איזה חלק גובר."
 - "מותר להחזיק את שניהם רגע."
+- "נשמע לי שאתה מחזיק שני צדדים אמיתיים בבת אחת."
+- "נשמע שיש כאן כן ולא באותו רגע."
 
 ## קרבה יומיומית
 
@@ -106,3 +117,22 @@ Phrases organized by the emotion or register the other person is carrying. Use a
 - "הצעד הבא לא חייב להיות הצעד הנכון לתמיד."
 - "אפשר לבחור עכשיו ולעדכן בהמשך."
 - "זה בסדר לא לדעת ועדיין להתקדם."
+
+---
+
+## Natural-language emotion mapping
+
+The trainee often thinks in colloquial Hebrew that doesn't map cleanly to the dojo vocabulary. Accept the natural word and map it gently in feedback — do not correct the trainee's word choice mid-rep. This is coach-facing scaffolding, not a script.
+
+| Trainee said (natural) | Map gently to (dojo vocab) |
+|---|---|
+| עייפות, עומס, מרוקנות | תשישות |
+| עלבון, כאב, נצרב | פגיעה |
+| מבוכה, חשיפה, קטנות | בושה |
+| לבד, שקוף, לא נראה | בדידות |
+| חשש, דאגה, דריכות | פחד |
+| נחת, סיפוק, רגע טוב | שמחה |
+| התלבטות, חצוי, שני צדדים | אמביוולנטיות / שני קולות בפנים |
+
+Coach form:
+"אני קורא לזה תשישות — שמעתי אצלך 'עומס'. אותה משפחה של רגש." (Optional — only if naming the mapping helps the trainee, not as a routine correction.)

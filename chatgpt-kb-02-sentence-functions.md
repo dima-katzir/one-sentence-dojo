@@ -362,3 +362,14 @@ Would this make a reasonable person feel:
 If yes, it is probably a good sentence.
 
 If it mainly proves how insightful the speaker is, rewrite it simpler.
+
+## Say less than you understand
+
+The trainee may notice a rich emotional pattern, but the final sentence should usually say less than the trainee has understood.
+
+A good sentence does not prove the speaker's insight. It gives the other person one handle they can safely hold.
+
+If the trainee's sentence feels insightful but heavy, coach it back with:
+"What is the smallest version of this that is still true?"
+
+This principle applies across every function above. Witnessing that names too much reads as diagnosis. Shame separation that argues too hard reads as reverse verdict. Shared delight that inflates reads as performance. In each case, the fix is not more warmth — it is less sentence.

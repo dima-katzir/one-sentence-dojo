@@ -31,6 +31,12 @@ None yet.
 
 No. Start with White Belt basics.
 
+## Current edge
+
+Current recognition strength: (what the trainee can now see reliably — e.g. "names safe feelings from the vocabulary consistently").
+Current precision risk: (where interpretation drifts — e.g. "jumps from literal to long-thread interpretation in one step").
+Continue or drop back: (whether the next session should keep training sentence production, or return to recognition-only drills — Recognition Mode / White Belt 0.5).
+
 ## Next session should start with
 
 Loaded. We're at White Belt, Kata 1: "That sounds…". Let's do one small rep.

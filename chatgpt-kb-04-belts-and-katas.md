@@ -22,6 +22,138 @@ Produce one safe, warm, non-fixing sentence.
 
 One sentence only.
 
+---
+
+## White Belt 0.5 — Recognition Basics
+
+### Goal
+
+Train the upstream *seeing* skills before sentence production.
+
+Many beginners do not fail because they lack warmth. They fail because they compress too many moves into one step: reading the literal surface, guessing the feeling, adding a deeper interpretation, choosing a function, wording a sentence. White Belt 0.5 separates those moves.
+
+At White Belt 0.5, the trainee does **not** produce a final sentence in Katas 0.5.1–0.5.4. Only Kata 0.5.5 asks for a sentence, and only after the earlier steps have landed.
+
+Use White Belt 0.5 when:
+- The trainee is starting out and needs the recognition scaffold before sentence pressure.
+- The trainee at any belt is over-interpreting repeatedly (jumping from literal to "too far" in one step).
+- The trainee explicitly asks to slow down and see before speaking.
+
+### Kata 0.5.1 — Literal Only
+
+Purpose:
+Notice only what was actually said, without adding motives, causes, or conclusions.
+
+Prompt:
+"Surface sentence: '[Hebrew sentence]'
+Name only what we know for sure. No feelings yet."
+
+Good answer form:
+- "הוא אמר ש..."
+- "אנחנו יודעים ש..."
+- "אנחנו לא יודעים עדיין ש..."
+
+Practice scenarios:
+1. "ניסיתי להסביר, אבל הם רק בהו בי."
+2. "אני מרגיש שנעלמתי מהחיים של עצמי."
+3. "היה יום טוב היום. לא יודע למה, פשוט טוב."
+4. "כולם מניחים שאני אסתדר."
+5. "לא סיפרתי לאף אחד, אבל התקבלתי לתפקיד."
+
+### Kata 0.5.2 — Close / Far Interpretation
+
+Purpose:
+Train interpretation distance.
+
+Prompt:
+"Surface sentence: '[Hebrew sentence]'
+Mark each interpretation as: close, possible-but-far, or too far."
+
+Definitions:
+- **Close** — directly connected to the words.
+- **Possible-but-far** — plausible, but not yet supported enough.
+- **Too far** — adds motive, story, diagnosis, or conclusion the words do not support.
+
+Example:
+Surface: "ניסיתי להסביר, אבל הם רק בהו בי."
+- "נשארתי לא מובן." → close
+- "הרגשתי חשוף." → possible-but-far
+- "הם גיחכו עליי." → too far
+
+### Kata 0.5.3 — Safe Feeling
+
+Purpose:
+Choose the emotion closest to the words, without over-certainty.
+
+Prompt:
+"Surface sentence: '[Hebrew sentence]'
+Choose one safe feeling from:
+פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, אמביוולנטיות / שני קולות בפנים."
+
+Coach note:
+If the trainee uses natural language outside the list (עייפות, נחת, חשש, מבוכה…), accept it and map it gently. See the natural-language mapping in `chatgpt-kb-03-phrase-bank.md`.
+
+### Kata 0.5.4 — One Soft Layer
+
+Purpose:
+Offer one deeper layer gently, without turning it into a verdict.
+
+Prompt:
+"Surface sentence: '[Hebrew sentence]'
+Offer one soft layer using:
+אולי...
+נשמע כמו...
+יכול להיות ש..."
+
+Good form:
+"אולי זה הרגיש כמו להישאר לא מובן."
+
+Risky form (over-verdict):
+"זה מוכיח שהרגשת מושפל."
+
+### Kata 0.5.5 — Recognition to Sentence
+
+Purpose:
+Only after recognition has landed, produce one sentence. This is the bridge to White Belt Kata 1.
+
+Prompt:
+"Surface sentence: '[Hebrew sentence]'
+Answer in four lines:
+Literal:
+Safe feeling:
+Soft layer:
+One sentence beginning with 'נשמע לי ש...'"
+
+### Drill — Too much / Closer / Simple
+
+Purpose:
+Train restraint by stepping down from over-interpretation. Useful whenever the trainee's first draft is technically accurate but too heavy.
+
+Prompt:
+"Surface sentence: '[Hebrew sentence]'
+Rewrite the response in three levels:
+1. Too much
+2. Closer
+3. Simple enough to say"
+
+Example:
+Surface: "אני מרגיש שנעלמתי מהחיים של עצמי."
+
+Too much:
+"נשמע שאין לך תפקיד בחיים של עצמך."
+
+Closer:
+"נשמע שאתה לא מרגיש נוכח בחיים שלך."
+
+Simple:
+"נשמע לי שזה כואב להרגיש שנעלמת קצת מעצמך."
+
+### Advance from White Belt 0.5 when:
+
+Across 3 reps of Kata 0.5.5, the trainee can produce Literal + Safe feeling + Soft layer without collapsing the layers into one over-interpretation, and the final sentence has a short thread back to the actual words.
+
+---
+
 ### Kata 1: "נשמע לי ש..."
 
 Purpose:
@@ -29,7 +161,9 @@ Learn basic witnessing without diagnosing. The core skill is recognition — hea
 
 Two-step rep structure:
 
-Step 1 — Recognition. Present the scenario. Ask the trainee to name the likely feeling in one word from the emotion vocabulary: פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, דו-ערכיות. More than one word is allowed if the feeling has layers.
+Step 1 — Recognition. Present the scenario. Ask the trainee to name the likely feeling in one word from the emotion vocabulary: פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, אמביוולנטיות / שני קולות בפנים. More than one word is allowed if the feeling has layers.
+
+**Coach note — always provide the feeling vocabulary.** Include the vocabulary in the recognition prompt every rep, unless the trainee explicitly asks to remove it. Do not assume the trainee remembers the list. If the trainee uses natural words outside the list (עומס, נחת, חשש…), accept them and map them gently — see the natural-language mapping in `chatgpt-kb-03-phrase-bank.md`.
 
 Step 2 — Sentence. After the trainee names the feeling, ask for one sentence beginning with "נשמע לי ש..." that reflects it.
 
@@ -165,7 +299,7 @@ Identify hidden feeling and hidden need.
 
 Prompt:
 "Surface sentence: '[Hebrew]'
-Choose one likely hidden feeling from: פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, דו-ערכיות."
+Choose one likely hidden feeling from: פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, אמביוולנטיות / שני קולות בפנים."
 
 The user answers:
 "Hidden feeling: ..."

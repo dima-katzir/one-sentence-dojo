@@ -39,11 +39,27 @@ ChatGPT Projects cap the Instructions field at approximately 8000 characters. Af
 
 Must be ≤ 8000. If it's over, compress — move detail into `chatgpt-kb-01-core-guide.md` and leave a pointer.
 
+## Hebrew content conventions
+
+Trainee-facing content in `chatgpt-kb-02..05` is Hebrew. Structural scaffolding (function names, belt/kata/mode labels, prompt-format prose, evaluation labels, all of `chatgpt-instructions.md` and `chatgpt-kb-01-core-guide.md`) stays English.
+
+**Address:** trainee is addressed in **masculine singular** Hebrew throughout (`אתה`, `שלך`, `מותר לך`). Do not slip into feminine forms when addressing the trainee.
+
+**Sparring voices** in `chatgpt-kb-05-sparring-library.md`:
+- Spouse voice → feminine forms (`אני עייפה`, `הייתי צריכה`). Assumes masculine trainee with female partner. If the user says otherwise, swap.
+- Child / friend / coworker / group-member voices → masculine (default).
+
+**Register split by function:** hedged Hebrew (`נשמע לי ש...`, `זה מרגיש כמו...`) for witnessing / shame separation / containment / narrowing / curious invitation. Direct Hebrew (`אתה יכול...`, `מותר לך...`, `אני כאן, ו...`) for permission / warm boundary / reality without cruelty / agency restoration / repair / companionship / shared delight. Per-function labels live in `chatgpt-kb-02-sentence-functions.md`.
+
+**Emotion vocabulary** (Hebrew — the trainee names feelings from this list during Yellow Kata 1 recognition): פגיעה, בושה, בדידות, פחד, אכזבה, תשישות, בלבול, כעס, שמחה, סקרנות, אמביוולנטיות / שני קולות בפנים.
+
+**Beginner-move labels** (Hebrew — the three White Belt patterns): `נשמע לי ש...` (witnessing), `לא הוכחה ש...` (shame separation), `ועדיין...` (two-truths).
+
 ## Handoff-ingest workflow
 
 When the user pastes a session handoff from ChatGPT:
 
-1. Save it verbatim to `handoffs/YYYY-MM-DD-<belt>-<kata>.md` (e.g., `2026-07-08-white-kata1.md`; append `-a`/`-b` if multiple sessions the same day).
+1. Save it verbatim to `handoffs/YYYY-MM-DD-<belt>-<kata>.md` (e.g., `2026-07-08-white-kata1.md`; append `-a`/`-b` if multiple sessions the same day). Add a `Tags:` line under the title using the convention in `handoffs/README.md` (always `#dojo` + the current belt tag + the session-content tags).
 2. Update `dojo-progress.md`:
    - `Belt`, `Kata`, `Mode` — from the handoff.
    - `Last session date` — the handoff's date.
@@ -52,6 +68,7 @@ When the user pastes a session handoff from ChatGPT:
    - `Best recent sentences` — add the best sentence from this session; trim the list to keep it useful (5–10 entries max).
    - `Reps completed` — increment.
    - `Ready to advance?` — copy the guide's advance status.
+   - `Current edge` — populate all three lines from the handoff's `Current edge` block: current recognition strength, current precision risk, and whether the next session should continue sentence practice or drop back to recognition-only drills (Recognition Mode / White Belt 0.5). If the handoff's `Current edge` is thin, ask the user before inventing detail.
    - `Next session should start with` — copy from the handoff's next-rep field.
 3. Confirm the update by summarizing what changed in `dojo-progress.md` in one or two sentences.
 
